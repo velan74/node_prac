@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "password": "password123",
+    "age": 25
+  },
+  {
+    "id": 3,
+    "name": "lasila",
+    "email": "rakesh@gamil.co",
+    "password": "jkjkjk",
+    "age": 28
+  },
+  {
+    "id": 4,
+    "name": "king row",
+    "email": "row@gamil.co",
+    "password": "lion king",
+    "age": 22
+  },
+  {
+    "id": 7,
+    "name": "appi",
+    "email": "appivelan@gamil.com",
+    "password": "horse",
+    "age": "21"
+  },
+  {
+    "id": 8,
+    "name": "kumar ",
+    "email": "kumar@gamil.com",
+    "password": "jkjkjkj",
+    "age": "21"
+  },
+  {
+    "id": 9,
+    "name": "fasil",
+    "email": "velanvels1125@gmail.com",
+    "password": "jackser",
+    "age": "21"
+  }
+]

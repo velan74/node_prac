@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Fetcher</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        button { padding: 10px 20px; font-size: 16px; }
+        #output { margin-top: 20px; padding: 10px; border: 1px solid #ccc; }
+        pre { background: #f5f5f5; padding: 10px; }
+    </style>
+</head>
+<body>
+
+    <h2>Fetch Users</h2>
+    <button onclick="getUsers()">Load Users</button>
+
+    <div id="output">
+        <h3>Result:</h3>
+        <pre id="result"></pre>
+    </div>
+
+    <script>
+        async function getUsers() {
+            try {
+                const res = await fetch("http://localhost:5000/api/user");
+                const data = await res.json();
+
+                document.getElementById("result").textContent = 
+                    JSON.stringify(data, null, 2);   
+            } catch (err) {
+                document.getElementById("result").textContent = 
+                    "Error fetching users";
+            }
+        }
+    </script>
+
+</body>
+</html>
